@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feliz Dia dos Pais — Adriel para Marques</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #82f0ff;
+      --text: #222;
+      --accent: #ff0000;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      animation: fadeDown 1.2s ease;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+    main {
+      flex: 1;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .mensagem {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      margin-bottom: 40px;
+      animation: fadeUp 1.2s ease;
+    }
+    .mensagem h2 {
+      font-size: 1.5rem;
+      color: var(--accent);
+      margin-bottom: 15px;
+    }
+    .mensagem p {
+      font-size: 1.1rem;
+      color: #333;
+    }
+    .galeria {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .galeria img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+    .galeria img:hover {
+      transform: scale(1.03);
+    }
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      padding: 20px;
+      color: #888;
+      border-top: 1px solid #eee;
+    }
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Feliz Dia dos Pais</h1>
+    <p>Criado: De Adriel. Para: Pastor, professr, pai, amigo. Marques José — com todo carinho</p>
+  </header>
+  <main>
+    <div class="mensagem">
+      <h2>Mensagem Especial</h2>
+      <p>
+        papai, obrigado por ser meu exemplo e minha inspiração. 
+        Neste Dia dos Pais, Desejo tudo do bom e do MELHOR! Deus Abençoe sua vida!
+      </p>
+    </div>
+    <div class="galeria">
+      <img src="papai e eu.jpg" alt="Foto 1">
+      <img src="495094504_3164291853725943_4361783445351275168_n.jpg" alt="Foto 2">
+      <img src="494743505_3164291843725944_1799028483867720562_n.jpg" alt="Foto 3">
+      <img src="494913716_3162472103907918_3330708018070416702_n.jpg" alt="Foto 4">
+    </div>
+  </main>
+  <footer>
+    Criado por Adriel para Meu Pai, Marques.<br>
+  </footer>
+</body>
+</html>
